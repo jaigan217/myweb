@@ -1,0 +1,158 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --tvk-red: #8b0000;
+    /* Shaded Deep Red */
+    --tvk-bright-red: #cc0000;
+    --tvk-yellow: #ffcc00;
+    /* Electric Yellow */
+    --text-white: #ffffff;
+}
+
+body {
+    /* RED-YELLOW-RED BACKGROUND MIX */
+    background: linear-gradient(180deg, var(--tvk-red) 0%, var(--tvk-yellow) 50%, var(--tvk-red) 100%);
+    background-attachment: fixed;
+    /* Keeps colors steady while scrolling */
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+
+/* SLIM CENTERED NAV */
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--tvk-yellow);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--tvk-yellow);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+/* UNIVERSAL CENTERING FOR SECTIONS */
+
+section {
+    padding: 100px 10%;
+    /* Great Gap Space */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 60vh;
+}
+
+.hero {
+    height: 100vh;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid var(--tvk-yellow);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+
+/* MEDIUM WORDING */
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #000;
+    background: var(--tvk-yellow);
+    padding: 5px 20px;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+
+/* ABOUT SECTION EXTENDED */
+
+.content-box {
+    max-width: 800px;
+    /* Limits width for better reading */
+    background: rgba(0, 0, 0, 0.4);
+    /* Dark shade to make text readable on yellow BG */
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid var(--tvk-yellow);
+}
+
+.content-box p {
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+}
+
+
+/* SKILLS & PROJECTS */
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill-item {
+    background: #000;
+    border: 1px solid var(--tvk-yellow);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid var(--tvk-yellow);
+    max-width: 400px;
+}
+
+.card a {
+    color: var(--tvk-yellow);
+    font-weight: bold;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #000;
+    font-size: 0.8rem;
+}
